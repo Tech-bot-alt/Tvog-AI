@@ -22,32 +22,6 @@ tvog-ai
 └── README.md
 ```
 
-## Installation
-
-1. Clone the repository:
-   ```
-   git clone <repository-url>
-   cd tvog-ai
-   ```
-
-2. Navigate to the backend directory and install the required dependencies:
-   ```
-   cd backend
-   pip install -r requirements.txt
-   ```
-
-## Usage
-
-1. Start the backend server:
-   ```
-   python app.py
-   ```
-
-2. Open the frontend application in your web browser:
-   ```
-   open frontend/login.html
-   ```
-
 ## Features
 
 - User authentication with login and registration functionality.
